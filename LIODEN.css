@@ -171,14 +171,14 @@ border: none !important;
 border-radius: 0px !important;
 text-align: center !important;  }
 .alert-warning {
-background: #A8A8A7A8A8A7A8A8A7A8A8A7 !important;
-color: #HEX !important;}
+background: #A8A8A7 !important;
+color: #000000 !important;}
 .alert-danger {
-background: #A8A8A7A8A8A7 !important;
-color: #HEX !important;}
+background: #A8A8A7!important;
+color: #000000 !important;}
 .alert-success {
 background: #61FCFF !important;
-color: #HEX !important;}
+color: #000000 !important;}
  
 
 /*COMMENT BOX 
